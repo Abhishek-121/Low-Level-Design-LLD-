@@ -9,7 +9,7 @@ Write the notes based on understanding from the learning content.
 ## Why we need Strategy Design Pattern ?
 
 	• When there are multiple child of a class and overriding the method defined in base class
-	in same manner as that of other child class then it would led to duplicacy of code.
+	    in same manner as that of other child class then it would led to duplicacy of code.
 		Eg: When child class using their own capability instead of using it's parent and other
 		child at same level have the same as of their neighbour child then code duplication
 		occurred and it will continue if there is multilevel hierarchy then we can't do
